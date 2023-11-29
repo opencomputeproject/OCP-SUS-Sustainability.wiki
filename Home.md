@@ -1,3 +1,5 @@
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/f5c2c6b0cb8a18890b6012b3ce6c35226cefa08b.png" width="125" alt="Sustainability project logo" />
+
 # Welcome to the OCP Sustainability Project WIKI!
 
 *Disclaimer: Please do not submit any confidential information. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [OCP Policies](http://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.*
