@@ -134,6 +134,14 @@ Meetings are 3PM EST on Tuesdays.
 * [June 15, 2023](https://www.youtube.com/watch?v=9mjshwueSzQ)
 * [June 8, 2023](https://www.youtube.com/watch?v=YcImIrqb-l8)
 
+## Embodied Carbon Workstream
+
+The iMasons Climate Accord (iCA) and the Open Compute Project (OCP) have started an exciting journey in our joint effort to address the crucial issue of embodied carbon and its impact on data center sustainability. Both the iCA and OCP communities welcome your participation in a new Carbon Disclosure/Label Standardization Workstream.
+
+Scope 3 emissions, specifically embodied carbon in materials and equipment, pose a significant challenge to data center operators striving to achieve net-zero and carbon neutrality goals. As we recognize the urgency to reduce the carbon footprint of data centers, it is essential to engage our vast supply chain in measuring, reporting, and drawing down embodied carbon from data center inputs.
+
+The primary objective of our workstream is to develop a standardized framework for disclosing and managing embodied carbon in data center construction and operation. By establishing a clear and consistent approach, iCA and OCP aim to drive industry-wide collaboration and innovation, enabling data center operators to make informed decisions and take effective actions to reduce their environmental impact.
+
 ## Lifecyles Workstream Call Recordings
 
 * [October 6, 2021](https://www.youtube.com/watch?v=gPRssrE5Z8s)
