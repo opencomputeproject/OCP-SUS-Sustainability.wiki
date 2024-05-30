@@ -46,6 +46,8 @@ Dial by your location
 
 ==Documents==
 
+:- [https://www.opencompute.org/documents/ocp-sustainability-pdf OCP White Paper, Sustainability as the Fifth Tenant]
+:- [https://www.opencompute.org/documents/data-sanitization-for-the-circular-economy-1-pdf Data Sanitization for the Circular Economy]
 :- [https://docs.google.com/document/d/1JdzpI3QxvaURkSs5dl8NUVT0db71I1kpMnS2GN4UX4s/edit 2022 Monthly Meeting Minutes]
 :- [https://www.opencompute.org/documents/ocp-sustainability-2021-industry-whitepaper-pdf OCP White Paper, Sustainability Initiative]
 :- [https://www.opencompute.org/documents/lca-sop-in-ocp-document-submission-template-docx-pdf OCP White Paper, Life Cycle Assessment (LCA) Guidelines for Cloud Providers]
@@ -54,9 +56,18 @@ Dial by your location
 
 ==Recordings from Past Calls==
 ==General Sustainability Call Recordings==
+2024
+
+:- [https://www.youtube.com/watch?v=PCOLPu1dSv8 May 08, 2024]
+:- [https://www.youtube.com/watch?v=Z-efCwDGdsE Apr 10, 2024]
+:- [https://www.youtube.com/watch?v=W4mLm7roL1o Mar 13, 2024]
+:- [https://www.youtube.com/watch?v=0fsHnoKwr-U Feb 14, 2024]
+:- [https://www.youtube.com/watch?v=cebBf6nnFlg Jan 10, 2024]
 
 2023
-:- [https://opencompute-org.zoom.us/rec/share/k-pToeYm8qkbDZnEIcBKfvGlzV84xPN8WdMzDM_1d5ktu6iPXmH1Rp808KXQpYp8.wYVTv5MoVaRRNNDZ?pwd=vxutkg1s2xoToICZZF9U5i2qpaGIMn0A November 8th, 2023]
+:- [https://www.youtube.com/watch?v=3VmTdh_bTLY Dec 13, 2023]
+:- [https://www.youtube.com/watch?v=zdW20tpOQ2I Nov 08, 2023]
+:- [https://www.youtube.com/watch?v=XYPi0qkMuUg Oct 11, 2023]
 :- [https://www.youtube.com/watch?v=bzFf0Z-F-Bg July 17, 2023]
 :- [https://www.youtube.com/watch?v=ih-vhfrYMfA June 14, 2023]
 :- [https://www.youtube.com/watch?v=UPncIJ_SlCU May 18, 2023]
@@ -91,7 +102,7 @@ Dial by your location
 There is no standardized way to report the carbon emissions for circular business models. How can reporting incentivize circularity?
 
 Call Recordings
-:- Coming Soon
+:- [https://opencompute-org.zoom.us/rec/share/CqTF9DxxJcRY3hUAybXqzjVl2SaeNPTQK9DrNbKAI8CrIAkaAMy1L9rNg7lraSzw.yWroxr1g2PNvi24o April 18th, 2024]
 
 ==Carbon Modeling ==
 [https://ocp-all.groups.io/g/Sustainability-Carbon-Modeling '''Working Group Home Page''']
@@ -110,6 +121,7 @@ Meetings are 3PM EST on Tuesdays.
 [https://docs.google.com/document/d/1ijtX3oi4BlCX4uAA25Bfpaxj6A_wtp05HYisf6FpBrA/edit?usp=sharing Draft White Paper]
 
 Call Recordings
+:- [https://opencompute-org.zoom.us/rec/share/fAgR1-hqJklcJ-HCk3g9MkttaCv_8yVYYnVibi68VcWNHnGdTvLviTI3c1u3h9sK.skbgI4Qjz1A35pkh Mar 26th, 2024]
 :- [https://www.youtube.com/watch?v=Q3_P6X3pYjI July 20, 2023]
 :- [https://www.youtube.com/watch?v=ObgtdfaumM4 July 13, 2023]
 :- [https://www.youtube.com/watch?v=OPUYrf6KiTU July 6, 2023]
@@ -125,6 +137,11 @@ Scope 3 emissions, specifically embodied carbon in materials and equipment, pose
 The primary objective of our workstream is to develop a standardized framework for disclosing and managing embodied carbon in data center construction and operation. By establishing a clear and consistent approach, iCA and OCP aim to drive industry-wide collaboration and innovation, enabling data center operators to make informed decisions and take effective actions to reduce their environmental impact.
 
 *[https://ocp-all.groups.io/g/Sustainability-Embodied-Carbon Join the Embodied Carbon Discussion]
+
+Call Recordings
+:- [https://opencompute-org.zoom.us/rec/share/wmTo0rasSGZJckAAaV3kbAE_ODGE0w3IrTGdqh52MYV4OreRCU0SnnQ8Q_vmjQ.1F5BWKQOfQgLhcT1 April 17th, 2024]
+:- [https://opencompute-org.zoom.us/rec/share/MGUwk417Yj_VPPRf3HWzyE71mlTnNhuMKwLluMVRcrjeNjkNnsI8SlgIVIerWxSd.YOKJgllCvp0ZMLeD Mar 20th, 2024]
+:- [https://opencompute-org.zoom.us/rec/share/Cd7f_6-dPbi3pDhIMDsRFtOuu6RyOlwaPEbjw7IMj_XZMljT2_sfpVeAUmsVc5T7.cxiwAHkwLHfs3PvD Mar 1, 2024]
 
 ==Lifecyles Workstream Call Recordings==
 :- [https://www.youtube.com/watch?v=gPRssrE5Z8s October 6, 2021]
