@@ -188,6 +188,8 @@ Meetings are 3PM EST on Tuesdays.
 * [https://www.youtube.com/watch?v=Nt5fTovMzwE Jan 17, 2024]
 
 ===Lifecyles Workstream Call Recordings===
+
+====Call Recordings====
 :- [https://www.youtube.com/watch?v=gPRssrE5Z8s October 6, 2021]
 :- [https://www.youtube.com/watch?v=_ALAjAgNN50 September 22, 2021]
 :- [https://www.youtube.com/watch?v=6Ef5npEaWNQ August 25, 2021]
@@ -199,6 +201,8 @@ Meetings are 3PM EST on Tuesdays.
 :- [https://www.youtube.com/watch?v=l2wQCqdT_pc April 9, 2021]
 
 ===Metrics & LCA Call Recordings===
+
+====Call Recordings====
 :- [https://www.youtube.com/watch?v=xhKYCjjv1Pk August 29, 2023 - DCEM]
 :- [https://www.youtube.com/watch?v=QKDASkqWb7o July 24, 2023 - DCEM]
 :- [https://www.youtube.com/watch?v=5P6ahkCmbws July 10, 2023]
@@ -216,3 +220,24 @@ Meetings are 3PM EST on Tuesdays.
 :- April 28, 2021 Call Not Recorded
 :- [https://www.youtube.com/watch?v=iBDuICLMfFs April 21, 2021]
 :- [https://www.youtube.com/watch?v=FXVgrWWdtiI April 8, 2021]
+
+===Power Telemetry sub-project===
+
+====Call Recordings====
+:- [https://www.youtube.com/watch?v=4Kzxwn-8ce4 May 30, 2024]
+:- [https://www.youtube.com/watch?v=kQVaENXtcrw May 16, 2024]
+:- [https://www.youtube.com/watch?v=X1BmpBDGZfk Apr 25, 2024]
+:- [https://www.youtube.com/watch?v=23oP3Ru3N2o Apr 18, 2024]
+:- [https://www.youtube.com/watch?v=jiWY5V6RGNk Mar 28, 2024]
+:- [https://www.youtube.com/watch?v=v5rDNKNSguA Mar 14, 2024]
+:- [https://www.youtube.com/watch?v=UVfMc-SKtyY Mar 07, 2024]
+:- [https://www.youtube.com/watch?v=Cy9Kv4b2cHQ Feb 01, 2024]
+:- [https://www.youtube.com/watch?v=A1uYMGHmZ7U Jan 25, 2024]
+:- [https://www.youtube.com/watch?v=6WRG5Fcb_zE Jan 11, 2024]
+:- [https://www.youtube.com/watch?v=2wYL89QapBY Jan 04, 2024]
+:- [https://www.youtube.com/watch?v=AzYtFGTGAE0 Dec 07, 2023]
+:- [https://www.youtube.com/watch?v=OgxnODBTlYQ Nov 30, 2023]
+:- [https://www.youtube.com/watch?v=OoNeNJv3Yv4 Nov 16, 2023]
+:- [https://www.youtube.com/watch?v=DjeggBahBtg Nov 09, 2023]
+:- [https://www.youtube.com/watch?v=lp_sgChUJuI Nov 02, 2023]
+:- [https://www.youtube.com/watch?v=GCNHbWE8vqc Oct 26, 2023]
