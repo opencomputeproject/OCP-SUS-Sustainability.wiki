@@ -181,9 +181,11 @@ Meetings are 3PM EST on Tuesdays.
 :- [https://ocp-all.groups.io/g/Sustainability-Embodied-Carbon Join the Embodied Carbon Discussion]
 
 ====Call Recordings====
-:- [https://opencompute-org.zoom.us/rec/share/wmTo0rasSGZJckAAaV3kbAE_ODGE0w3IrTGdqh52MYV4OreRCU0SnnQ8Q_vmjQ.1F5BWKQOfQgLhcT1 April 17th, 2024]
-:- [https://opencompute-org.zoom.us/rec/share/MGUwk417Yj_VPPRf3HWzyE71mlTnNhuMKwLluMVRcrjeNjkNnsI8SlgIVIerWxSd.YOKJgllCvp0ZMLeD Mar 20th, 2024]
-:- [https://opencompute-org.zoom.us/rec/share/Cd7f_6-dPbi3pDhIMDsRFtOuu6RyOlwaPEbjw7IMj_XZMljT2_sfpVeAUmsVc5T7.cxiwAHkwLHfs3PvD Mar 1, 2024]
+* [https://www.youtube.com/watch?v=Xvdu-Q3xtkk May 15, 2024]
+* [https://www.youtube.com/watch?v=dT62UNrUXpU Apr 17, 2024]
+* [https://www.youtube.com/watch?v=10E47L-HYlk Mar 20, 2024]
+* [https://www.youtube.com/watch?v=IxwhU2rHTDc Mar 01, 2024]
+* [https://www.youtube.com/watch?v=Nt5fTovMzwE Jan 17, 2024]
 
 ===Lifecyles Workstream Call Recordings===
 :- [https://www.youtube.com/watch?v=gPRssrE5Z8s October 6, 2021]
