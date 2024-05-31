@@ -122,13 +122,29 @@ Meetings are 3PM EST on Tuesdays.
 
 [https://docs.google.com/document/d/1ijtX3oi4BlCX4uAA25Bfpaxj6A_wtp05HYisf6FpBrA/edit?usp=sharing Draft White Paper]
 
-Call Recordings
-:- [https://opencompute-org.zoom.us/rec/share/fAgR1-hqJklcJ-HCk3g9MkttaCv_8yVYYnVibi68VcWNHnGdTvLviTI3c1u3h9sK.skbgI4Qjz1A35pkh Mar 26th, 2024]
-:- [https://www.youtube.com/watch?v=Q3_P6X3pYjI July 20, 2023]
-:- [https://www.youtube.com/watch?v=ObgtdfaumM4 July 13, 2023]
-:- [https://www.youtube.com/watch?v=OPUYrf6KiTU July 6, 2023]
-:- [https://www.youtube.com/watch?v=9mjshwueSzQ June 15, 2023]
-:- [https://www.youtube.com/watch?v=YcImIrqb-l8 June 8, 2023]
+===Call Recordings===
+
+====2024====
+* [https://www.youtube.com/watch?v=z7r1rJkH4JU Apr 02, 2024]
+* [https://www.youtube.com/watch?v=U9jllnVLRzs Jan 23, 2024]
+* [https://www.youtube.com/watch?v=DvGvqD1udBg Jan 16, 2024]
+* [https://www.youtube.com/watch?v=dlWWhaC89L8 Jan 09, 2024]
+
+====2023====
+* [https://www.youtube.com/watch?v=ClXjZjcxu6w Dec 12, 2023]
+* [https://www.youtube.com/watch?v=lTBbucLRkKM Dec 05, 2023]
+* [https://www.youtube.com/watch?v=XeTTchdm_I4 Nov 28, 2023]
+* [https://www.youtube.com/watch?v=nsYp2NoirBQ Nov 16, 2023]
+* [https://www.youtube.com/watch?v=R-GHEbsnsMQ Nov 09, 2023]
+* [https://www.youtube.com/watch?v=MMM-v8xCxow Oct 05, 2023]
+* [https://www.youtube.com/watch?v=tITHW2xtLFI Sep 28, 2023]
+* [https://www.youtube.com/watch?v=nVTNTY_Nt6E Sep 21, 2023]
+* [https://www.youtube.com/watch?v=tMX-4yLRjkk Sep 14, 2023]
+* [https://www.youtube.com/watch?v=Q3_P6X3pYjI July 20, 2023]
+* [https://www.youtube.com/watch?v=ObgtdfaumM4 July 13, 2023]
+* [https://www.youtube.com/watch?v=OPUYrf6KiTU July 6, 2023]
+* [https://www.youtube.com/watch?v=9mjshwueSzQ June 15, 2023]
+* [https://www.youtube.com/watch?v=YcImIrqb-l8 June 8, 2023]
 
 ==Embodied Carbon ==
 
