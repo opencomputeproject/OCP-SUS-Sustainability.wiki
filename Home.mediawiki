@@ -15,34 +15,14 @@ Publish (how-to) guidelines to offer frameworks for a supply-side resource consu
 Develop OCP-certified design and sourcing practices and creating circular operating modes.
 
 ==Scope of Work:==
-* Mission: The primary mission of this workstream is to identify industry best practices that can be shared across vendors, suppliers as well as end user behavior that promotes re-usability and circularity.  With a focus to understand and explain circularity from technical and operational point of view, the workstream is investigating key elements in system and component design, and how to design with reusability in mind.
+:- Mission: The primary mission of this workstream is to identify industry best practices that can be shared across vendors, suppliers as well as end user behavior that promotes re-usability and circularity.  With a focus to understand and explain circularity from technical and operational point of view, the workstream is investigating key elements in system and component design, and how to design with reusability in mind.
 
 ==History==
-[https://www.opencompute.org/w/index.php?title=History_of_the_OCP_Sustainability_Initaive Historical Context]
+:- [https://www.opencompute.org/w/index.php?title=History_of_the_OCP_Sustainability_Initaive Historical Context]
 
 ==Initiative Leadership==
-:-[mailto:mohan.j.kumar@ocproject.net Mohan Kumar] (Intel)
-:-[mailto:Alex.Rakow@se.com Alexander Rakow] (Schneider Electric)
-
-==Call Calendar:==
-These meetings are recorded via audio and video. By participating you consent that these recordings may be made publicly available. Any presentation materials, proposals and meeting minutes are published on the respective project's wiki page and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found at http://opencompute.org/about/ocp-policies/. If you have any questions, please contact OCP.
-
-The General Sustainability Project meets every second Wednesday of the month, and alternates between 8:00-9:30 Pacific time and 17:00-18:30 Pacific time.
-
-Please join my meeting from your computer, tablet or smartphone. 
-[https://opencompute-org.zoom.us/j/89458347254?pwd=Umo1czUvSi9vdkJta2hBWGJJNWVvZz09 General Sustainability Initiative Call Link] <br>
-
-Dial by your location
-:- +1 929 205 6099 US (New York)
-:- +1 301 715 8592 US (Washington DC)
-:- +1 312 626 6799 US (Chicago)
-:- +1 253 215 8782 US (Tacoma)
-:- +1 346 248 7799 US (Houston)
-:- +1 669 900 6833 US (San Jose)
-
-:- Meeting ID: 894 5834 7254
-
-:- [https://opencompute-org.zoom.us/u/kX87PMdDo Find your local number]
+:- [mailto:mohan.j.kumar@ocproject.net Mohan Kumar] (Intel)
+:- [mailto:Alex.Rakow@se.com Alexander Rakow] (Schneider Electric)
 
 ==Documents==
 
@@ -54,17 +34,36 @@ Dial by your location
 :- [https://docs.google.com/document/d/1NF4Jd8nJSaLHhinEEybsWi-RI Introduction to Design for Circularity Guide]
 :- [https://docs.google.com/spreadsheets/d/1ryWHLr5zj4ZzvhzIu3Lk0uS2lOfrG0q2nNHQEBIHMao/edit Design for Circularity Guide]
 
-==Recordings from Past Calls==
-==General Sustainability Call Recordings==
-2024
+==Call Calendar:==
+These meetings are recorded via audio and video. By participating you consent that these recordings may be made publicly available. Any presentation materials, proposals and meeting minutes are published on the respective project's wiki page and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found at http://opencompute.org/about/ocp-policies/. If you have any questions, please contact OCP.
 
+The General Sustainability Project meets every second Wednesday of the month, and alternates between 8:00-9:30 Pacific time and 17:00-18:30 Pacific time.
+
+Please join my meeting from your computer, tablet or smartphone. 
+:- [https://opencompute-org.zoom.us/j/89458347254?pwd=Umo1czUvSi9vdkJta2hBWGJJNWVvZz09 General Sustainability Initiative Call Link]
+
+Dial by your location
+:- +1 929 205 6099 US (New York)
+:- +1 301 715 8592 US (Washington DC)
+:- +1 312 626 6799 US (Chicago)
+:- +1 253 215 8782 US (Tacoma)
+:- +1 346 248 7799 US (Houston)
+:- +1 669 900 6833 US (San Jose)
+:- Meeting ID: 894 5834 7254
+:- [https://opencompute-org.zoom.us/u/kX87PMdDo Find your local number]
+
+==Recordings from Past Calls==
+
+===General Sustainability Call Recordings===
+
+====2024====
 :- [https://www.youtube.com/watch?v=PCOLPu1dSv8 May 08, 2024]
 :- [https://www.youtube.com/watch?v=Z-efCwDGdsE Apr 10, 2024]
 :- [https://www.youtube.com/watch?v=W4mLm7roL1o Mar 13, 2024]
 :- [https://www.youtube.com/watch?v=0fsHnoKwr-U Feb 14, 2024]
 :- [https://www.youtube.com/watch?v=cebBf6nnFlg Jan 10, 2024]
 
-2023
+====2023====
 :- [https://www.youtube.com/watch?v=3VmTdh_bTLY Dec 13, 2023]
 :- [https://www.youtube.com/watch?v=zdW20tpOQ2I Nov 08, 2023]
 :- [https://www.youtube.com/watch?v=XYPi0qkMuUg Oct 11, 2023]
@@ -76,13 +75,13 @@ Dial by your location
 :- [https://www.youtube.com/watch?v=DjD7IwpDmEc February 8, 2023]
 :- No Recording - January 11, 2023
 
-2022
+====2022====
 :- [https://www.youtube.com/watch?v=WndbzpDjvVI May 11, 2022]
 :- [https://www.youtube.com/watch?v=tEPDyQ3TFGg April 13, 2022]
 :- [https://www.youtube.com/watch?v=O5ogmkETrkA March 9, 2022]
 :- [https://www.youtube.com/watch?v=qxZKhpgnNVs January 12, 2022]
 
-2021
+====2021====
 :- [https://www.youtube.com/watch?v=QnKiBfHFfg4 December 8, 2021]
 :- November 17, 2021 Call Not Recorded
 :- [https://www.youtube.com/watch?v=xj7Dde4DIRo October 12, 2021]
@@ -96,20 +95,18 @@ Dial by your location
 :- [https://www.youtube.com/watch?v=Flwx5p5iRiw February 17 Call] and [https://docs.google.com/document/d/126Br-ThKaGrU7wj6byhT8M9G4y6M0DSDvIvhYhD5Ii8/edit?usp=sharing Feb 17 Meeting Minutes]
 :- [https://www.youtube.com/watch?v=MYEkisHwUkU February 3 (Kickoff Call)] and [https://docs.google.com/document/d/18nQB4WwYW9uQFMr53WeFkuI73OnUCaRR3xJhPIjZY2Q/edit?ts=601ae5ad Feb 3 Meeting Minutes]
 
-==Carbon Accounting for Circularity ==
-[https://ocp-all.groups.io/g/Sustainability-Carbon-Accounting '''Working Group Home Page''']
+===Carbon Accounting for Circularity ===
+:- [https://ocp-all.groups.io/g/Sustainability-Carbon-Accounting '''Working Group Home Page''']
+:- There is no standardized way to report the carbon emissions for circular business models. How can reporting incentivize circularity?
 
-There is no standardized way to report the carbon emissions for circular business models. How can reporting incentivize circularity?
-
-Call Recordings
+====Call Recordings====
 * [https://www.youtube.com/watch?v=ShG7ADQ-BEM May 16, 2024]
 * [https://www.youtube.com/watch?v=1Yy9-_afqMA Apr 18, 2024]
 * [https://www.youtube.com/watch?v=aUZTfvPWBSo Feb 15, 2024]
 
-==Carbon Modeling ==
-[https://ocp-all.groups.io/g/Sustainability-Carbon-Modeling '''Working Group Home Page''']
-
-This workstream focuses on embodied carbon, which is the CO2e emitted by the manufacture of the physical entities within a data center.  Embodied carbon cannot be directly measured, rather it is modeled, and thus this workstream is named OCP Sustainability Carbon Modeling.
+===Carbon Modeling ===
+:- [https://ocp-all.groups.io/g/Sustainability-Carbon-Modeling '''Working Group Home Page''']
+:- This workstream focuses on embodied carbon, which is the CO2e emitted by the manufacture of the physical entities within a data center.  Embodied carbon cannot be directly measured, rather it is modeled, and thus this workstream is named OCP Sustainability Carbon Modeling.
  
 This workstream was created to address the following challenges:
 *1.	Data Access: How to obtain best estimates of embodied CO2e values from the supply chain and researchers.
@@ -118,19 +115,18 @@ This workstream was created to address the following challenges:
 
 Meetings are 3PM EST on Tuesdays.
 
-[https://docs.google.com/document/d/19G667Y40nnonbMKqP2Of9Q0AHu6kJvtDcalesfpGan8/edit#heading=h.9afnltnwoljr Minutes]
+:- [https://docs.google.com/document/d/19G667Y40nnonbMKqP2Of9Q0AHu6kJvtDcalesfpGan8/edit#heading=h.9afnltnwoljr Minutes]
+:- [https://docs.google.com/document/d/1ijtX3oi4BlCX4uAA25Bfpaxj6A_wtp05HYisf6FpBrA/edit?usp=sharing Draft White Paper]
 
-[https://docs.google.com/document/d/1ijtX3oi4BlCX4uAA25Bfpaxj6A_wtp05HYisf6FpBrA/edit?usp=sharing Draft White Paper]
+====Call Recordings====
 
-===Call Recordings===
-
-====2024====
+=====2024=====
 * [https://www.youtube.com/watch?v=z7r1rJkH4JU Apr 02, 2024]
 * [https://www.youtube.com/watch?v=U9jllnVLRzs Jan 23, 2024]
 * [https://www.youtube.com/watch?v=DvGvqD1udBg Jan 16, 2024]
 * [https://www.youtube.com/watch?v=dlWWhaC89L8 Jan 09, 2024]
 
-====2023====
+=====2023=====
 * [https://www.youtube.com/watch?v=ClXjZjcxu6w Dec 12, 2023]
 * [https://www.youtube.com/watch?v=lTBbucLRkKM Dec 05, 2023]
 * [https://www.youtube.com/watch?v=XeTTchdm_I4 Nov 28, 2023]
@@ -146,22 +142,50 @@ Meetings are 3PM EST on Tuesdays.
 * [https://www.youtube.com/watch?v=9mjshwueSzQ June 15, 2023]
 * [https://www.youtube.com/watch?v=YcImIrqb-l8 June 8, 2023]
 
-==Embodied Carbon ==
+===Data Center Efficiency Metrics (DCEM) / Sustainability Metrics workstream===
 
-The iMasons Climate Accord (iCA) and the Open Compute Project (OCP) have started an exciting journey in our joint effort to address the crucial issue of embodied carbon and its impact on data center sustainability. Both the iCA and OCP communities welcome your participation in a new Carbon Disclosure/Label Standardization Workstream.
+====Call Recordings====
 
-Scope 3 emissions, specifically embodied carbon in materials and equipment, pose a significant challenge to data center operators striving to achieve net-zero and carbon neutrality goals. As we recognize the urgency to reduce the carbon footprint of data centers, it is essential to engage our vast supply chain in measuring, reporting, and drawing down embodied carbon from data center inputs.
+=====2024=====
+* [https://www.youtube.com/watch?v=RVql7ZMfADw May 24, 2024]
+* [https://www.youtube.com/watch?v=ueh4biTne4o May 17, 2024]
+* [https://www.youtube.com/watch?v=YBv7SORKtTA May 03, 2024]
+* [https://www.youtube.com/watch?v=nRCiNTFiHT8 Apr 19, 2024]
+* [https://www.youtube.com/watch?v=z4uUYM-77Ps Apr 12, 2024]
+* [https://www.youtube.com/watch?v=EcemmFhM2_s Apr 05, 2024]
+* [https://www.youtube.com/watch?v=t592UNf2hGE Mar 29, 2024]
+* [https://www.youtube.com/watch?v=NdmKDcex9oU Mar 15, 2024]
+* [https://www.youtube.com/watch?v=dxk2PDsBRDA Mar 08, 2024]
+* [https://www.youtube.com/watch?v=Kr1NeFkVVAI Feb 09, 2024]
+* [https://www.youtube.com/watch?v=vvtOsvEatp0 Feb 02, 2024]
+* [https://www.youtube.com/watch?v=flaAwhA13y8 Jan 26, 2024]
+* [https://www.youtube.com/watch?v=DSDpMgJP7NY Jan 19, 2024]
+* [https://www.youtube.com/watch?v=d3dVNZEhz2E Jan 12, 2024]
+* [https://www.youtube.com/watch?v=ugtI_DWsGR0 Jan 05, 2024]
 
-The primary objective of our workstream is to develop a standardized framework for disclosing and managing embodied carbon in data center construction and operation. By establishing a clear and consistent approach, iCA and OCP aim to drive industry-wide collaboration and innovation, enabling data center operators to make informed decisions and take effective actions to reduce their environmental impact.
+=====2023=====
+* [https://www.youtube.com/watch?v=Csn-MXpfImw Dec 15, 2023]
+* [https://www.youtube.com/watch?v=sKnkmIJYJdM Dec 01, 2023]
+* [https://www.youtube.com/watch?v=Ed_RunidfNI Nov 17, 2023]
+* [https://www.youtube.com/watch?v=fMLDFNJp6FI Nov 03, 2023]
+* [https://www.youtube.com/watch?v=yJ-1VEsr4Ik Oct 13, 2023]
+* [https://www.youtube.com/watch?v=pydI7vDzna4 Oct 06, 2023]
+* [https://www.youtube.com/watch?v=OnxuFVXjLRo Oct 02, 2023]
 
-*[https://ocp-all.groups.io/g/Sustainability-Embodied-Carbon Join the Embodied Carbon Discussion]
+===Embodied Carbon===
 
-Call Recordings
+:- The iMasons Climate Accord (iCA) and the Open Compute Project (OCP) have started an exciting journey in our joint effort to address the crucial issue of embodied carbon and its impact on data center sustainability. Both the iCA and OCP communities welcome your participation in a new Carbon Disclosure/Label Standardization Workstream.
+:- Scope 3 emissions, specifically embodied carbon in materials and equipment, pose a significant challenge to data center operators striving to achieve net-zero and carbon neutrality goals. As we recognize the urgency to reduce the carbon footprint of data centers, it is essential to engage our vast supply chain in measuring, reporting, and drawing down embodied carbon from data center inputs.
+:- The primary objective of our workstream is to develop a standardized framework for disclosing and managing embodied carbon in data center construction and operation. By establishing a clear and consistent approach, iCA and OCP aim to drive industry-wide collaboration and innovation, enabling data center operators to make informed decisions and take effective actions to reduce their environmental impact.
+
+:- [https://ocp-all.groups.io/g/Sustainability-Embodied-Carbon Join the Embodied Carbon Discussion]
+
+====Call Recordings====
 :- [https://opencompute-org.zoom.us/rec/share/wmTo0rasSGZJckAAaV3kbAE_ODGE0w3IrTGdqh52MYV4OreRCU0SnnQ8Q_vmjQ.1F5BWKQOfQgLhcT1 April 17th, 2024]
 :- [https://opencompute-org.zoom.us/rec/share/MGUwk417Yj_VPPRf3HWzyE71mlTnNhuMKwLluMVRcrjeNjkNnsI8SlgIVIerWxSd.YOKJgllCvp0ZMLeD Mar 20th, 2024]
 :- [https://opencompute-org.zoom.us/rec/share/Cd7f_6-dPbi3pDhIMDsRFtOuu6RyOlwaPEbjw7IMj_XZMljT2_sfpVeAUmsVc5T7.cxiwAHkwLHfs3PvD Mar 1, 2024]
 
-==Lifecyles Workstream Call Recordings==
+===Lifecyles Workstream Call Recordings===
 :- [https://www.youtube.com/watch?v=gPRssrE5Z8s October 6, 2021]
 :- [https://www.youtube.com/watch?v=_ALAjAgNN50 September 22, 2021]
 :- [https://www.youtube.com/watch?v=6Ef5npEaWNQ August 25, 2021]
@@ -172,7 +196,7 @@ Call Recordings
 :- [https://www.youtube.com/watch?v=hKsNaXozvWU May 5, 2021]
 :- [https://www.youtube.com/watch?v=l2wQCqdT_pc April 9, 2021]
 
-==Metrics & LCA Call Recordings==
+===Metrics & LCA Call Recordings===
 :- [https://www.youtube.com/watch?v=xhKYCjjv1Pk August 29, 2023 - DCEM]
 :- [https://www.youtube.com/watch?v=QKDASkqWb7o July 24, 2023 - DCEM]
 :- [https://www.youtube.com/watch?v=5P6ahkCmbws July 10, 2023]
