@@ -15,7 +15,7 @@ Publish (how-to) guidelines to offer frameworks for a supply-side resource consu
 Develop OCP-certified design and sourcing practices and creating circular operating modes.
 
 ==Scope of Work:==
-:- Mission: The primary mission of this workstream is to identify industry best practices that can be shared across vendors, suppliers as well as end user behavior that promotes re-usability and circularity.  With a focus to understand and explain circularity from technical and operational point of view, the workstream is investigating key elements in system and component design, and how to design with reusability in mind.
+Mission: The primary mission of this workstream is to identify industry best practices that can be shared across vendors, suppliers as well as end user behavior that promotes re-usability and circularity.  With a focus to understand and explain circularity from technical and operational point of view, the workstream is investigating key elements in system and component design, and how to design with reusability in mind.
 
 ==History==
 :- [https://www.opencompute.org/w/index.php?title=History_of_the_OCP_Sustainability_Initaive Historical Context]
@@ -56,83 +56,100 @@ Dial by your location
 
 ===General Sustainability Call Recordings===
 
-====2024====
-:- [https://www.youtube.com/watch?v=wKjv-_4ZHYg Aug 28, 2024]
-:- [https://www.youtube.com/watch?v=KVmG_N9l9kE Aug 14, 2024]
-:- [https://www.youtube.com/watch?v=eIHqdzHKpj8 Jun 12, 2024]
-:- [https://www.youtube.com/watch?v=PCOLPu1dSv8 May 08, 2024]
-:- [https://www.youtube.com/watch?v=Z-efCwDGdsE Apr 10, 2024]
-:- [https://www.youtube.com/watch?v=W4mLm7roL1o Mar 13, 2024]
-:- [https://www.youtube.com/watch?v=0fsHnoKwr-U Feb 14, 2024]
-:- [https://www.youtube.com/watch?v=cebBf6nnFlg Jan 10, 2024]
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+! 2024
+! 2023
+! 2022
+! 2021
+|-
+| style="width:25%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=8BSGeOil9C8 Nov 13, 2024]
+* [https://www.youtube.com/watch?v=IqeSekyhhZY Oct 09, 2024]
+* [https://www.youtube.com/watch?v=wKjv-_4ZHYg Aug 28, 2024]
+* [https://www.youtube.com/watch?v=KVmG_N9l9kE Aug 14, 2024]
+* [https://www.youtube.com/watch?v=eIHqdzHKpj8 Jun 12, 2024]
+* [https://www.youtube.com/watch?v=PCOLPu1dSv8 May 08, 2024]
+* [https://www.youtube.com/watch?v=Z-efCwDGdsE Apr 10, 2024]
+* [https://www.youtube.com/watch?v=W4mLm7roL1o Mar 13, 2024]
+* [https://www.youtube.com/watch?v=0fsHnoKwr-U Feb 14, 2024]
+* [https://www.youtube.com/watch?v=cebBf6nnFlg Jan 10, 2024]
+| style="width:25%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=3VmTdh_bTLY Dec 13, 2023]
+* [https://www.youtube.com/watch?v=zdW20tpOQ2I Nov 08, 2023]
+* [https://www.youtube.com/watch?v=XYPi0qkMuUg Oct 11, 2023]
+* [https://www.youtube.com/watch?v=bzFf0Z-F-Bg July 17, 2023]
+* [https://www.youtube.com/watch?v=ih-vhfrYMfA June 14, 2023]
+* [https://www.youtube.com/watch?v=UPncIJ_SlCU May 18, 2023]
+* [https://www.youtube.com/watch?v=G5olhs139vc April 12, 2023]
+* [https://www.youtube.com/watch?v=Rh5_uEzRkww March 8, 2023]
+* [https://www.youtube.com/watch?v=DjD7IwpDmEc February 8, 2023]
+* No Recording - January 11, 2023
+| style="width:25%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=WndbzpDjvVI May 11, 2022]
+* [https://www.youtube.com/watch?v=tEPDyQ3TFGg April 13, 2022]
+* [https://www.youtube.com/watch?v=O5ogmkETrkA March 9, 2022]
+* [https://www.youtube.com/watch?v=qxZKhpgnNVs January 12, 2022]
+| style="width:25%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=QnKiBfHFfg4 December 8, 2021]
+* November 17, 2021 Call Not Recorded
+* [https://www.youtube.com/watch?v=xj7Dde4DIRo October 12, 2021]
+* [https://www.youtube.com/watch?v=-XZcB9EUPbc September 8, 2021]
+* [https://www.youtube.com/watch?v=ydfiMkwT1k0 August 11, 2021]
+* [https://www.youtube.com/watch?v=aGoIu2pKZZs July 14 Call]
+* [https://www.youtube.com/watch?v=pEaaTZa2kqE June 9 Call] [https://drive.google.com/file/d/1HNQee_9fE1_ARbrGhxdneAezExWHwyor/view?usp=sharing The International EPD System (Sebastian Welling)]
+* [https://www.youtube.com/watch?v=eMrHdXCtPWM May 12 Call] [https://docs.google.com/document/d/10pTJAQsigon_ywXPv_2zovgP7jAJJxeP_mzWBFLHPbo/edit# May 12 Meeting Minutes]
+* [https://www.youtube.com/watch?v=ERCrCt7DaTI April 14 Call] [https://docs.google.com/document/d/1EpOxQM_3nsZMfflh2UV-Jc-b3sjdjkJisq6O9cQ2nGI/edit#  April 14 Meeting Minutes]
+* [https://www.youtube.com/watch?v=DjO0vOIXPM4 March 3 Call] and [https://docs.google.com/document/d/1WNSofipspqd402OlvYpVup6ZrhD2V8L-jbTl1xs8Kw8/edit Mar 3 Meeting Minutes] 
+* [https://www.youtube.com/watch?v=Flwx5p5iRiw February 17 Call] and [https://docs.google.com/document/d/126Br-ThKaGrU7wj6byhT8M9G4y6M0DSDvIvhYhD5Ii8/edit?usp=sharing Feb 17 Meeting Minutes]
+* [https://www.youtube.com/watch?v=MYEkisHwUkU February 3 (Kickoff Call)] and [https://docs.google.com/document/d/18nQB4WwYW9uQFMr53WeFkuI73OnUCaRR3xJhPIjZY2Q/edit?ts=601ae5ad Feb 3 Meeting Minutes]
+|}
 
-====2023====
-:- [https://www.youtube.com/watch?v=3VmTdh_bTLY Dec 13, 2023]
-:- [https://www.youtube.com/watch?v=zdW20tpOQ2I Nov 08, 2023]
-:- [https://www.youtube.com/watch?v=XYPi0qkMuUg Oct 11, 2023]
-:- [https://www.youtube.com/watch?v=bzFf0Z-F-Bg July 17, 2023]
-:- [https://www.youtube.com/watch?v=ih-vhfrYMfA June 14, 2023]
-:- [https://www.youtube.com/watch?v=UPncIJ_SlCU May 18, 2023]
-:- [https://www.youtube.com/watch?v=G5olhs139vc April 12, 2023]
-:- [https://www.youtube.com/watch?v=Rh5_uEzRkww March 8, 2023]
-:- [https://www.youtube.com/watch?v=DjD7IwpDmEc February 8, 2023]
-:- No Recording - January 11, 2023
-
-====2022====
-:- [https://www.youtube.com/watch?v=WndbzpDjvVI May 11, 2022]
-:- [https://www.youtube.com/watch?v=tEPDyQ3TFGg April 13, 2022]
-:- [https://www.youtube.com/watch?v=O5ogmkETrkA March 9, 2022]
-:- [https://www.youtube.com/watch?v=qxZKhpgnNVs January 12, 2022]
-
-====2021====
-:- [https://www.youtube.com/watch?v=QnKiBfHFfg4 December 8, 2021]
-:- November 17, 2021 Call Not Recorded
-:- [https://www.youtube.com/watch?v=xj7Dde4DIRo October 12, 2021]
-:- [https://www.youtube.com/watch?v=-XZcB9EUPbc September 8, 2021]
-:- [https://www.youtube.com/watch?v=ydfiMkwT1k0 August 11, 2021]
-:- [https://www.youtube.com/watch?v=aGoIu2pKZZs July 14 Call]
-:- [https://www.youtube.com/watch?v=pEaaTZa2kqE June 9 Call] [https://drive.google.com/file/d/1HNQee_9fE1_ARbrGhxdneAezExWHwyor/view?usp=sharing The International EPD System (Sebastian Welling)]
-:- [https://www.youtube.com/watch?v=eMrHdXCtPWM May 12 Call] [https://docs.google.com/document/d/10pTJAQsigon_ywXPv_2zovgP7jAJJxeP_mzWBFLHPbo/edit# May 12 Meeting Minutes]
-:- [https://www.youtube.com/watch?v=ERCrCt7DaTI April 14 Call] [https://docs.google.com/document/d/1EpOxQM_3nsZMfflh2UV-Jc-b3sjdjkJisq6O9cQ2nGI/edit#  April 14 Meeting Minutes]
-:- [https://www.youtube.com/watch?v=DjO0vOIXPM4 March 3 Call] and [https://docs.google.com/document/d/1WNSofipspqd402OlvYpVup6ZrhD2V8L-jbTl1xs8Kw8/edit Mar 3 Meeting Minutes] 
-:- [https://www.youtube.com/watch?v=Flwx5p5iRiw February 17 Call] and [https://docs.google.com/document/d/126Br-ThKaGrU7wj6byhT8M9G4y6M0DSDvIvhYhD5Ii8/edit?usp=sharing Feb 17 Meeting Minutes]
-:- [https://www.youtube.com/watch?v=MYEkisHwUkU February 3 (Kickoff Call)] and [https://docs.google.com/document/d/18nQB4WwYW9uQFMr53WeFkuI73OnUCaRR3xJhPIjZY2Q/edit?ts=601ae5ad Feb 3 Meeting Minutes]
+==Sustainability Workstreams==
 
 ===Carbon Accounting for Circularity ===
+
 :- [https://ocp-all.groups.io/g/Sustainability-Carbon-Accounting '''Working Group Home Page''']
 :- There is no standardized way to report the carbon emissions for circular business models. How can reporting incentivize circularity?
 
-====Call Recordings====
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+| 2024
+|-
+| style="width:100%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=RYg-5lORu_A Aug 15, 2024]
 * [https://www.youtube.com/watch?v=RaInqyMvtLQ Jul 18, 2024]
 * [https://www.youtube.com/watch?v=csDrPc4a_vs Jun 27, 2024]
 * [https://www.youtube.com/watch?v=ShG7ADQ-BEM May 16, 2024]
 * [https://www.youtube.com/watch?v=1Yy9-_afqMA Apr 18, 2024]
 * [https://www.youtube.com/watch?v=aUZTfvPWBSo Feb 15, 2024]
+|}
 
 ===Carbon Modeling ===
+
 :- [https://ocp-all.groups.io/g/Sustainability-Carbon-Modeling '''Working Group Home Page''']
 :- This workstream focuses on embodied carbon, which is the CO2e emitted by the manufacture of the physical entities within a data center.  Embodied carbon cannot be directly measured, rather it is modeled, and thus this workstream is named OCP Sustainability Carbon Modeling.
  
 This workstream was created to address the following challenges:
-*1.	Data Access: How to obtain best estimates of embodied CO2e values from the supply chain and researchers.
-*2.	Data Opacity: How to understand the various methods that were utilized to estimate embodied CO2e at all steps along the supply chain.
-*3.	Data Grade: How to summarize the quality and completeness of the embodied CO2e estimates.
+* 1.	Data Access: How to obtain best estimates of embodied CO2e values from the supply chain and researchers.
+* 2.	Data Opacity: How to understand the various methods that were utilized to estimate embodied CO2e at all steps along the supply chain.
+* 3.	Data Grade: How to summarize the quality and completeness of the embodied CO2e estimates.
 
-Meetings are 3PM EST on Tuesdays.
+* Meetings are 3PM EST on Tuesdays.
+:* [https://docs.google.com/document/d/19G667Y40nnonbMKqP2Of9Q0AHu6kJvtDcalesfpGan8/edit#heading=h.9afnltnwoljr Minutes]
+:* [https://docs.google.com/document/d/1ijtX3oi4BlCX4uAA25Bfpaxj6A_wtp05HYisf6FpBrA/edit?usp=sharing Draft White Paper]
 
-:- [https://docs.google.com/document/d/19G667Y40nnonbMKqP2Of9Q0AHu6kJvtDcalesfpGan8/edit#heading=h.9afnltnwoljr Minutes]
-:- [https://docs.google.com/document/d/1ijtX3oi4BlCX4uAA25Bfpaxj6A_wtp05HYisf6FpBrA/edit?usp=sharing Draft White Paper]
-
-====Call Recordings====
-
-=====2024=====
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+| 2024
+| 2023
+|-
+| style="width:50%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=z7r1rJkH4JU Apr 02, 2024]
 * [https://www.youtube.com/watch?v=U9jllnVLRzs Jan 23, 2024]
 * [https://www.youtube.com/watch?v=DvGvqD1udBg Jan 16, 2024]
 * [https://www.youtube.com/watch?v=dlWWhaC89L8 Jan 09, 2024]
-
-=====2023=====
+| style="width:50%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=ClXjZjcxu6w Dec 12, 2023]
 * [https://www.youtube.com/watch?v=lTBbucLRkKM Dec 05, 2023]
 * [https://www.youtube.com/watch?v=XeTTchdm_I4 Nov 28, 2023]
@@ -147,12 +164,16 @@ Meetings are 3PM EST on Tuesdays.
 * [https://www.youtube.com/watch?v=OPUYrf6KiTU July 6, 2023]
 * [https://www.youtube.com/watch?v=9mjshwueSzQ June 15, 2023]
 * [https://www.youtube.com/watch?v=YcImIrqb-l8 June 8, 2023]
+|}
 
 ===Data Center Efficiency Metrics (DCEM) / Sustainability Metrics workstream===
 
-====Call Recordings====
-
-=====2024=====
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+| 2024
+| 2023
+|-
+| style="width:50%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=3k2AJoZVeZY Aug 30, 2024]
 * [https://www.youtube.com/watch?v=S6bWjT9_mm8 Aug 23, 2024]
 * [https://www.youtube.com/watch?v=Oq89WzJDqW0 Aug 02, 2024]
@@ -178,8 +199,7 @@ Meetings are 3PM EST on Tuesdays.
 * [https://www.youtube.com/watch?v=DSDpMgJP7NY Jan 19, 2024]
 * [https://www.youtube.com/watch?v=d3dVNZEhz2E Jan 12, 2024]
 * [https://www.youtube.com/watch?v=ugtI_DWsGR0 Jan 05, 2024]
-
-=====2023=====
+| style="width:50%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=Csn-MXpfImw Dec 15, 2023]
 * [https://www.youtube.com/watch?v=sKnkmIJYJdM Dec 01, 2023]
 * [https://www.youtube.com/watch?v=Ed_RunidfNI Nov 17, 2023]
@@ -187,6 +207,7 @@ Meetings are 3PM EST on Tuesdays.
 * [https://www.youtube.com/watch?v=yJ-1VEsr4Ik Oct 13, 2023]
 * [https://www.youtube.com/watch?v=pydI7vDzna4 Oct 06, 2023]
 * [https://www.youtube.com/watch?v=OnxuFVXjLRo Oct 02, 2023]
+|}
 
 ===Embodied Carbon===
 
@@ -196,7 +217,15 @@ Meetings are 3PM EST on Tuesdays.
 
 :- [https://ocp-all.groups.io/g/Sustainability-Embodied-Carbon Join the Embodied Carbon Discussion]
 
-====Call Recordings====
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+| 2024
+|-
+| style="width:100%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=hfsM9MxGByE Nov 20, 2024]
+* [https://www.youtube.com/watch?v=t7Z5VrHQ-GE Nov 14, 2024]
+* [https://www.youtube.com/watch?v=PABb_yYYBV4 Sep 18, 2024]
+* [https://www.youtube.com/watch?v=1NxCgtzq3L0 Aug 21, 2024]
 * [https://www.youtube.com/watch?v=P_NOVOpMWKY Jul 17, 2024]
 * [https://www.youtube.com/watch?v=M7dA0t9W8j4 Jun 26, 2024]
 * [https://www.youtube.com/watch?v=Xvdu-Q3xtkk May 15, 2024]
@@ -204,59 +233,75 @@ Meetings are 3PM EST on Tuesdays.
 * [https://www.youtube.com/watch?v=10E47L-HYlk Mar 20, 2024]
 * [https://www.youtube.com/watch?v=IxwhU2rHTDc Mar 01, 2024]
 * [https://www.youtube.com/watch?v=Nt5fTovMzwE Jan 17, 2024]
+|}
 
 ===Lifecyles Workstream Call Recordings===
 
-====Call Recordings====
-:- [https://www.youtube.com/watch?v=gPRssrE5Z8s October 6, 2021]
-:- [https://www.youtube.com/watch?v=_ALAjAgNN50 September 22, 2021]
-:- [https://www.youtube.com/watch?v=6Ef5npEaWNQ August 25, 2021]
-:- [https://www.youtube.com/watch?v=WhFWaFTrBM0 August 11, 2021]
-:- [https://www.youtube.com/watch?v=We1WgrTMmmA June 16, 2021]
-:- [https://www.youtube.com/watch?v=2hYey2Mij_c June 2, 2021] 
-:- [https://www.youtube.com/watch?v=J26ZdZgvP0Q May 19, 2021]
-:- [https://www.youtube.com/watch?v=hKsNaXozvWU May 5, 2021]
-:- [https://www.youtube.com/watch?v=l2wQCqdT_pc April 9, 2021]
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+| 2024
+|-
+| style="width:100%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=gPRssrE5Z8s October 6, 2021]
+* [https://www.youtube.com/watch?v=_ALAjAgNN50 September 22, 2021]
+* [https://www.youtube.com/watch?v=6Ef5npEaWNQ August 25, 2021]
+* [https://www.youtube.com/watch?v=WhFWaFTrBM0 August 11, 2021]
+* [https://www.youtube.com/watch?v=We1WgrTMmmA June 16, 2021]
+* [https://www.youtube.com/watch?v=2hYey2Mij_c June 2, 2021] 
+* [https://www.youtube.com/watch?v=J26ZdZgvP0Q May 19, 2021]
+* [https://www.youtube.com/watch?v=hKsNaXozvWU May 5, 2021]
+* [https://www.youtube.com/watch?v=l2wQCqdT_pc April 9, 2021]
+|}
 
 ===Metrics & LCA Call Recordings===
 
-====Call Recordings====
-:- [https://www.youtube.com/watch?v=xhKYCjjv1Pk August 29, 2023 - DCEM]
-:- [https://www.youtube.com/watch?v=QKDASkqWb7o July 24, 2023 - DCEM]
-:- [https://www.youtube.com/watch?v=5P6ahkCmbws July 10, 2023]
-:- [https://www.youtube.com/watch?v=QVWFdUZe8yc June 26, 2023 - DCEM]
-:- [https://www.youtube.com/watch?v=mDRzcM9ghns December 8, 2021]
-:- November 24, 2021 Call Not Recorded
-:- [https://www.youtube.com/watch?v=2__G4CST8Ig October 27, 2021]
-:- [https://www.youtube.com/watch?v=JBnQ5KfzPEU October 12, 2021]
-:- [https://www.youtube.com/watch?v=9eC_mUM8Mrs September 15, 2021]
-:- [https://www.youtube.com/watch?v=0TPlDWjq7xU September 1, 2021]
-:- [https://www.youtube.com/watch?v=SySg_qiA5RI July 21, 2021]
-:- July 14, 2021 Call Not Recorded
-:- [https://www.youtube.com/watch?v=CoTE4uU8pAs June 23, 2021]
-:- [https://www.youtube.com/watch?v=x_XzzrCM3Ig May 12, 2021]
-:- April 28, 2021 Call Not Recorded
-:- [https://www.youtube.com/watch?v=iBDuICLMfFs April 21, 2021]
-:- [https://www.youtube.com/watch?v=FXVgrWWdtiI April 8, 2021]
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+| 2024
+|-
+| style="width:100%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=xhKYCjjv1Pk August 29, 2023 - DCEM]
+* [https://www.youtube.com/watch?v=QKDASkqWb7o July 24, 2023 - DCEM]
+* [https://www.youtube.com/watch?v=5P6ahkCmbws July 10, 2023]
+* [https://www.youtube.com/watch?v=QVWFdUZe8yc June 26, 2023 - DCEM]
+* [https://www.youtube.com/watch?v=mDRzcM9ghns December 8, 2021]
+* November 24, 2021 Call Not Recorded
+* [https://www.youtube.com/watch?v=2__G4CST8Ig October 27, 2021]
+* [https://www.youtube.com/watch?v=JBnQ5KfzPEU October 12, 2021]
+* [https://www.youtube.com/watch?v=9eC_mUM8Mrs September 15, 2021]
+* [https://www.youtube.com/watch?v=0TPlDWjq7xU September 1, 2021]
+* [https://www.youtube.com/watch?v=SySg_qiA5RI July 21, 2021]
+* July 14, 2021 Call Not Recorded
+* [https://www.youtube.com/watch?v=CoTE4uU8pAs June 23, 2021]
+* [https://www.youtube.com/watch?v=x_XzzrCM3Ig May 12, 2021]
+* April 28, 2021 Call Not Recorded
+* [https://www.youtube.com/watch?v=iBDuICLMfFs April 21, 2021]
+* [https://www.youtube.com/watch?v=FXVgrWWdtiI April 8, 2021]
+|}
 
 ===Power Telemetry sub-project===
 
-====Call Recordings====
-:- [https://www.youtube.com/watch?v=jyxJPrpzFlc Jul 11, 2024]
-:- [https://www.youtube.com/watch?v=4Kzxwn-8ce4 May 30, 2024]
-:- [https://www.youtube.com/watch?v=kQVaENXtcrw May 16, 2024]
-:- [https://www.youtube.com/watch?v=X1BmpBDGZfk Apr 25, 2024]
-:- [https://www.youtube.com/watch?v=23oP3Ru3N2o Apr 18, 2024]
-:- [https://www.youtube.com/watch?v=jiWY5V6RGNk Mar 28, 2024]
-:- [https://www.youtube.com/watch?v=v5rDNKNSguA Mar 14, 2024]
-:- [https://www.youtube.com/watch?v=UVfMc-SKtyY Mar 07, 2024]
-:- [https://www.youtube.com/watch?v=Cy9Kv4b2cHQ Feb 01, 2024]
-:- [https://www.youtube.com/watch?v=A1uYMGHmZ7U Jan 25, 2024]
-:- [https://www.youtube.com/watch?v=6WRG5Fcb_zE Jan 11, 2024]
-:- [https://www.youtube.com/watch?v=2wYL89QapBY Jan 04, 2024]
-:- [https://www.youtube.com/watch?v=AzYtFGTGAE0 Dec 07, 2023]
-:- [https://www.youtube.com/watch?v=OgxnODBTlYQ Nov 30, 2023]
-:- [https://www.youtube.com/watch?v=OoNeNJv3Yv4 Nov 16, 2023]
-:- [https://www.youtube.com/watch?v=DjeggBahBtg Nov 09, 2023]
-:- [https://www.youtube.com/watch?v=lp_sgChUJuI Nov 02, 2023]
-:- [https://www.youtube.com/watch?v=GCNHbWE8vqc Oct 26, 2023]
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+| 2024
+|-
+| style="width:100%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=jyxJPrpzFlc Jul 11, 2024]
+* [https://www.youtube.com/watch?v=4Kzxwn-8ce4 May 30, 2024]
+* [https://www.youtube.com/watch?v=kQVaENXtcrw May 16, 2024]
+* [https://www.youtube.com/watch?v=X1BmpBDGZfk Apr 25, 2024]
+* [https://www.youtube.com/watch?v=23oP3Ru3N2o Apr 18, 2024]
+* [https://www.youtube.com/watch?v=jiWY5V6RGNk Mar 28, 2024]
+* [https://www.youtube.com/watch?v=v5rDNKNSguA Mar 14, 2024]
+* [https://www.youtube.com/watch?v=UVfMc-SKtyY Mar 07, 2024]
+* [https://www.youtube.com/watch?v=Cy9Kv4b2cHQ Feb 01, 2024]
+* [https://www.youtube.com/watch?v=A1uYMGHmZ7U Jan 25, 2024]
+* [https://www.youtube.com/watch?v=6WRG5Fcb_zE Jan 11, 2024]
+* [https://www.youtube.com/watch?v=2wYL89QapBY Jan 04, 2024]
+* [https://www.youtube.com/watch?v=AzYtFGTGAE0 Dec 07, 2023]
+* [https://www.youtube.com/watch?v=OgxnODBTlYQ Nov 30, 2023]
+* [https://www.youtube.com/watch?v=OoNeNJv3Yv4 Nov 16, 2023]
+* [https://www.youtube.com/watch?v=DjeggBahBtg Nov 09, 2023]
+* [https://www.youtube.com/watch?v=lp_sgChUJuI Nov 02, 2023]
+* [https://www.youtube.com/watch?v=GCNHbWE8vqc Oct 26, 2023]
+|}
