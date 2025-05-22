@@ -1,6 +1,5 @@
 <img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/927e08ace4f01b09ab4ad31c191e8ff6d032b5ca.png" width="125" alt="Sustainability project logo" />
 
-[[File:Opencompute-TM-logo-2-600w-v1-1.png|right]]
 ==Welcome:==
 Welcome to the OCP Sustainability Project.
 
