@@ -1,5 +1,6 @@
 <img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/927e08ace4f01b09ab4ad31c191e8ff6d032b5ca.png" width="125" alt="Sustainability project logo" />
 
+[[File:Opencompute-TM-logo-2-600w-v1-1.png|right]]
 ==Welcome:==
 Welcome to the OCP Sustainability Project.
 
@@ -58,12 +59,19 @@ Dial by your location
 
 {| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
 |-
+! 2025
 ! 2024
 ! 2023
 ! 2022
 ! 2021
 |-
-| style="width:25%; vertical-align:top; text-align:left;" |
+| style="width:20%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=KWm-Mq6S27M May 14, 2025]
+* [https://www.youtube.com/watch?v=j-LGb6CKG8Y Apr 09, 2025]
+* [https://www.youtube.com/watch?v=T5QEHn9A3qs Feb 12, 2025]
+* [https://www.youtube.com/watch?v=MBY2imL6zHI Jan 08, 2025]
+| style="width:20%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=fW9GFGe73NU Dec 11, 2024]
 * [https://www.youtube.com/watch?v=8BSGeOil9C8 Nov 13, 2024]
 * [https://www.youtube.com/watch?v=IqeSekyhhZY Oct 09, 2024]
 * [https://www.youtube.com/watch?v=wKjv-_4ZHYg Aug 28, 2024]
@@ -74,7 +82,7 @@ Dial by your location
 * [https://www.youtube.com/watch?v=W4mLm7roL1o Mar 13, 2024]
 * [https://www.youtube.com/watch?v=0fsHnoKwr-U Feb 14, 2024]
 * [https://www.youtube.com/watch?v=cebBf6nnFlg Jan 10, 2024]
-| style="width:25%; vertical-align:top; text-align:left;" |
+| style="width:20%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=3VmTdh_bTLY Dec 13, 2023]
 * [https://www.youtube.com/watch?v=zdW20tpOQ2I Nov 08, 2023]
 * [https://www.youtube.com/watch?v=XYPi0qkMuUg Oct 11, 2023]
@@ -85,12 +93,12 @@ Dial by your location
 * [https://www.youtube.com/watch?v=Rh5_uEzRkww March 8, 2023]
 * [https://www.youtube.com/watch?v=DjD7IwpDmEc February 8, 2023]
 * No Recording - January 11, 2023
-| style="width:25%; vertical-align:top; text-align:left;" |
+| style="width:20%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=WndbzpDjvVI May 11, 2022]
 * [https://www.youtube.com/watch?v=tEPDyQ3TFGg April 13, 2022]
 * [https://www.youtube.com/watch?v=O5ogmkETrkA March 9, 2022]
 * [https://www.youtube.com/watch?v=qxZKhpgnNVs January 12, 2022]
-| style="width:25%; vertical-align:top; text-align:left;" |
+| style="width:20%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=QnKiBfHFfg4 December 8, 2021]
 * November 17, 2021 Call Not Recorded
 * [https://www.youtube.com/watch?v=xj7Dde4DIRo October 12, 2021]
@@ -171,10 +179,20 @@ This workstream was created to address the following challenges:
 
 {| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
 |-
-| 2024
-| 2023
+! 2025
+! 2024
+! 2023
 |-
-| style="width:50%; vertical-align:top; text-align:left;" |
+| style="width:34%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=ySjs5SjTE04 Mar 14, 2025]
+* [https://www.youtube.com/watch?v=Nsx25vsSQ1M Mar 07, 2025]
+* [https://www.youtube.com/watch?v=lcwAp_yDHh8 Feb 14, 2025]
+* [https://www.youtube.com/watch?v=QtJWKbAY9mc Feb 07, 2025]
+* [https://www.youtube.com/watch?v=O_QhrhuwYk4 Jan 31, 2025]
+* [https://www.youtube.com/watch?v=KanXClP-Dm8 Jan 17, 2025]
+* [https://www.youtube.com/watch?v=JvzpwJZsOGk Jan 10, 2025]
+| style="width:33%; vertical-align:top; text-align:left;" |
+* [https://www.youtube.com/watch?v=camgqixX6fM Dec 06, 2024]
 * [https://www.youtube.com/watch?v=C8LivsyzkdY Nov 08, 2024]
 * [https://www.youtube.com/watch?v=Z6KYWV3gL0w Nov 01, 2024]
 * [https://www.youtube.com/watch?v=VoAOSQRS-ic Oct 25, 2024]
@@ -208,7 +226,7 @@ This workstream was created to address the following challenges:
 * [https://www.youtube.com/watch?v=DSDpMgJP7NY Jan 19, 2024]
 * [https://www.youtube.com/watch?v=d3dVNZEhz2E Jan 12, 2024]
 * [https://www.youtube.com/watch?v=ugtI_DWsGR0 Jan 05, 2024]
-| style="width:50%; vertical-align:top; text-align:left;" |
+| style="width:33%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=Csn-MXpfImw Dec 15, 2023]
 * [https://www.youtube.com/watch?v=sKnkmIJYJdM Dec 01, 2023]
 * [https://www.youtube.com/watch?v=Ed_RunidfNI Nov 17, 2023]
@@ -316,4 +334,14 @@ This workstream was created to address the following challenges:
 * [https://www.youtube.com/watch?v=DjeggBahBtg Nov 09, 2023]
 * [https://www.youtube.com/watch?v=lp_sgChUJuI Nov 02, 2023]
 * [https://www.youtube.com/watch?v=GCNHbWE8vqc Oct 26, 2023]
+|}
+
+===Water Efficiency Metrics & Grading Workstream Call Recordings===
+
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+| 2025
+|-
+| style="width:100%; vertical-align:top; text-align:left;" |
+* Coming Soon
 |}
